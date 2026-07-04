@@ -1,0 +1,6 @@
+# BLE Heart Rate Monitor - Desktop Application
+# Python 3.10+, PyQt6, bleak BLE library
+
+PyQt6>=6.6.0
+bleak>=0.21.0
+pyqtgraph>=0.13.0
